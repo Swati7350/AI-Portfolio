@@ -58,36 +58,9 @@ const projects = [
 ---
 <section class="section-benefits flat-spacing pt-0" id="benefits">
   <div class="container">
-    <div class="heading-section center mb-70">
+    <div class="heading-section center mb-32">
       <div class="heading-sub fw-semibold effectFade fadeUp">Client Results</div>
       <div class="heading-title text-gradient-3 effectFade fadeRotateX">Shipped. Scaled. Sustained.</div>
-    </div>
-
-    <div class="row">
-      <div class="col-lg-5">
-        <div class="benefits-box benefits-secure">
-          <div class="benefits-secure-inner text-center">
-            <img src="/wp-content/themes/aigocy/assets/images/item/benefits-1.svg" alt="Layered security illustration" loading="lazy" decoding="async" />
-          </div>
-          <div class="content">
-            <h6 class="fw-semibold title">Secure by Design</h6>
-            <p class="text text-secondary">PII handling, SSO/SAML, RBAC, encryption, and audit trails - built in, not bolted on. Enterprise-ready from the start.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-7">
-        <div class="benefits-box benefits-design">
-          <div class="benefits-design-inner">
-            <img class="item-img-1" src="/wp-content/themes/aigocy/assets/images/item/benefits-2.svg" alt="AI experience design illustration" loading="lazy" decoding="async" />
-            <img class="item-img-2 rightleft" src="/wp-content/themes/aigocy/assets/images/item/benefits-3.png" alt="" loading="lazy" decoding="async" />
-            <img class="item-img-3 updown" src="/wp-content/themes/aigocy/assets/images/item/benefits-4.png" alt="" loading="lazy" decoding="async" />
-          </div>
-          <div class="content">
-            <h6 class="fw-semibold title">Design-Led AI Experiences</h6>
-            <p class="text text-secondary">We craft prompts, interfaces, and guardrails that feel intuitive - so adoption rises and support tickets fall.</p>
-          </div>
-        </div>
-      </div>
     </div>
 
     <div class="case-studies-accordion-wrapper">
@@ -362,6 +335,15 @@ const projects = [
     .case-study-panel__overlay,
     .case-study-panel__label,
     .case-study-panel__content { transition: none !important; }
+  }
+
+  .section-benefits {
+    padding-top: clamp(1.5rem, 3vw, 2rem);
+    padding-bottom: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .case-studies-accordion-wrapper {
+    margin-top: clamp(1rem, 2vw, 1.5rem);
   }
 </style>
 

@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Case Studies | PARAS AI Innovations">
+  <main>
+    <section class="section-case-studies flat-spacing">
+      <div class="container">
+        <div class="heading-section center mb-60">
+          <div class="heading-sub fw-semibold effectFade fadeUp">Our Work</div>
+          <div class="heading-title text-gradient-2 effectFade fadeRotateX">Case Studies</div>
+        </div>
+
+        <div class="case-studies-empty">
+          <div class="empty-state">
+            <div class="empty-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="12" width="48" height="40" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 20h48M16 28h16M16 36h24M16 44h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="empty-title">Coming Soon</h2>
+            <p class="empty-description">
+              We're currently preparing detailed case studies showcasing our latest projects and client successes. Check back soon for in-depth insights into how we've delivered transformative AI solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  main {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section-case-studies {
+    flex: 1;
+    background: var(--neutral-50, #fafafa);
+  }
+
+  .case-studies-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+  }
+
+  .empty-state {
+    text-align: center;
+    max-width: 500px;
+  }
+
+  .empty-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 32px;
+    color: rgba(253, 58, 37, 0.3);
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  .empty-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .empty-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--text-primary, #09090b);
+    margin: 0 0 16px;
+    animation: fadeUp 0.6s ease-out 0.1s forwards;
+    opacity: 0;
+  }
+
+  .empty-description {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--text-secondary, #71717a);
+    margin: 0;
+    animation: fadeUp 0.6s ease-out 0.2s forwards;
+    opacity: 0;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .case-studies-empty {
+      min-height: 300px;
+    }
+
+    .empty-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 24px;
+    }
+
+    .empty-title {
+      font-size: 1.5rem;
+    }
+
+    .empty-description {
+      font-size: 1rem;
+    }
+  }
+</style>
