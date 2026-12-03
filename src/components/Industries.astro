@@ -4,77 +4,104 @@ const industries = [
     id: 'legal',
     name: 'Legal',
     description: 'Contract intelligence, document analysis, and legal workflow automation.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 3h16c.552 0 1 .448 1 1v12c0 .552-.448 1-1 1h-4v3l-4-3h-8c-.552 0-1-.448-1-1V4c0-.552.448-1 1-1z" stroke="#1e40af" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M8 8h8M8 11h6" stroke="#1e40af" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="40" y="20" width="120" height="160" rx="8" stroke="#1e40af" stroke-width="2" fill="#eff6ff"/>
+      <path d="M60 40h80M60 60h80M60 80h60M60 100h80M60 120h70M60 140h75" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 160h100" stroke="#1e40af" stroke-width="2.5" stroke-linecap="round"/>
     </svg>`
   },
   {
     id: 'healthcare',
     name: 'Healthcare',
     description: 'Patient data management, medical records, and healthcare automation.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="#059669" stroke-width="1.5" fill="none"/>
-      <path d="M12 7v10M7 12h10" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="80" r="45" stroke="#059669" stroke-width="2" fill="#d1fae5" opacity="0.3"/>
+      <path d="M100 55v50M75 80h50" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+      <path d="M60 140h80c3.3 0 6 2.7 6 6v8c0 3.3-2.7 6-6 6H60c-3.3 0-6-2.7-6-6v-8c0-3.3 2.7-6 6-6z" stroke="#059669" stroke-width="2" fill="none"/>
+      <circle cx="80" cy="155" r="4" fill="#059669"/>
+      <circle cx="120" cy="155" r="4" fill="#059669"/>
     </svg>`
   },
   {
     id: 'fintech',
     name: 'FinTech',
     description: 'Financial data processing, risk analysis, and transaction automation.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z" stroke="#7c3aed" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M4 8h16M4 12h16M4 16h10" stroke="#7c3aed" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="35" y="30" width="130" height="100" rx="6" stroke="#7c3aed" stroke-width="2" fill="#f3e8ff" opacity="0.3"/>
+      <path d="M50 55h100M50 75h100M50 95h60" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+      <path d="M120 90l15-20v40l-15-20M140 50l25 35-25 35" stroke="#7c3aed" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="100" cy="155" r="8" stroke="#7c3aed" stroke-width="2" fill="none"/>
+      <circle cx="100" cy="155" r="12" stroke="#7c3aed" stroke-width="1.5" fill="none"/>
     </svg>`
   },
   {
     id: 'manufacturing',
     name: 'Manufacturing',
     description: 'Production systems, inventory management, and operational automation.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 7h2v11H4V7zM8 5h2v13H8V5zM12 6h2v12h-2V6zM16 7h2v11h-2V7z" stroke="#dc2626" stroke-width="1.5" fill="none"/>
-      <path d="M2 18h20" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="60" width="140" height="90" rx="4" stroke="#dc2626" stroke-width="2" fill="none"/>
+      <rect x="45" y="45" width="20" height="20" stroke="#dc2626" stroke-width="2" fill="none"/>
+      <rect x="135" y="45" width="20" height="20" stroke="#dc2626" stroke-width="2" fill="none"/>
+      <path d="M60 75h30M110 75h30M60 100h30M110 100h30" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="60" cy="145" r="4" fill="#dc2626"/>
+      <circle cx="100" cy="145" r="4" fill="#dc2626"/>
+      <circle cx="140" cy="145" r="4" fill="#dc2626"/>
     </svg>`
   },
   {
     id: 'logistics',
     name: 'Logistics & Supply Chain',
     description: 'Tracking systems, operational dashboards, and connected workflows.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M2 10h20v8c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2v-8z" stroke="#ea580c" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="6" cy="20" r="2" stroke="#ea580c" stroke-width="1.5" fill="none"/>
-      <circle cx="18" cy="20" r="2" stroke="#ea580c" stroke-width="1.5" fill="none"/>
-      <path d="M4 10V6h4V3H4c-1.1 0-2 .9-2 2v5z" stroke="#ea580c" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M25 100h40v50H25V100z" stroke="#ea580c" stroke-width="2" fill="none"/>
+      <path d="M65 90h80v60H65V90z" stroke="#ea580c" stroke-width="2" fill="none"/>
+      <path d="M25 120h40M65 110h80" stroke="#ea580c" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+      <circle cx="45" cy="155" r="6" stroke="#ea580c" stroke-width="2" fill="none"/>
+      <circle cx="145" cy="155" r="6" stroke="#ea580c" stroke-width="2" fill="none"/>
+      <path d="M50 50l30-20v30M80 60l30-25v35" stroke="#ea580c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>`
   },
   {
     id: 'retail',
     name: 'Retail & E-commerce',
     description: 'E-commerce platforms, customer experience, and business analytics.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M7 4H3v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V4h-4V2h-2v2H9V2H7v2z" stroke="#c026d3" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M6 8h12M6 12h12M6 16h8" stroke="#c026d3" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 40h100l-15 90H65L50 40z" stroke="#c026d3" stroke-width="2" fill="#f3e8ff" opacity="0.3"/>
+      <path d="M60 40h80" stroke="#c026d3" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="75" cy="90" r="6" stroke="#c026d3" stroke-width="2" fill="none"/>
+      <circle cx="125" cy="90" r="6" stroke="#c026d3" stroke-width="2" fill="none"/>
+      <path d="M50 130h100c2 0 4 2 4 4v24c0 2-2 4-4 4H50c-2 0-4-2-4-4v-24c0-2 2-4 4-4z" stroke="#c026d3" stroke-width="2" fill="none"/>
+      <path d="M70 145h60M75 155h50" stroke="#c026d3" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
     </svg>`
   },
   {
     id: 'professional',
     name: 'Professional Services',
     description: 'Client portals, knowledge systems, and business process automation.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M20 3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z" stroke="#0891b2" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="8" cy="8" r="1" fill="#0891b2"/>
-      <path d="M8 10h8M8 13h8M8 16h4" stroke="#0891b2" stroke-width="1.5" stroke-linecap="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="70" cy="60" r="18" stroke="#0891b2" stroke-width="2" fill="#cffafe" opacity="0.3"/>
+      <circle cx="130" cy="60" r="18" stroke="#0891b2" stroke-width="2" fill="#cffafe" opacity="0.3"/>
+      <circle cx="100" cy="110" r="18" stroke="#0891b2" stroke-width="2" fill="#cffafe" opacity="0.3"/>
+      <path d="M70 85v10M130 85v10M100 135v10" stroke="#0891b2" stroke-width="2" stroke-linecap="round"/>
+      <path d="M70 95h60M75 110h50M80 125h40" stroke="#0891b2" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+      <path d="M70 60-130 110M130 60-100 110M100 110-130 150" stroke="#0891b2" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
     </svg>`
   },
   {
     id: 'realestate',
     name: 'Real Estate',
     description: 'Property platforms, lead management, and customer engagement.',
-    svg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M10 2L2 8v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8l-8-6zm2 15h-4v-4h4v4z" stroke="#0369a1" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    svg: `<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 25L50 65v95c0 5 4 9 9 9h82c5 0 9-4 9-9V65L100 25z" stroke="#0369a1" stroke-width="2" fill="#cffafe" opacity="0.3"/>
+      <path d="M75 90h50v50H75V90z" stroke="#0369a1" stroke-width="2" fill="none"/>
+      <path d="M75 115h50M100 90v50" stroke="#0369a1" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+      <circle cx="88" cy="105" r="4" fill="#0369a1"/>
+      <circle cx="112" cy="105" r="4" fill="#0369a1"/>
+      <path d="M60 60h80" stroke="#0369a1" stroke-width="2" stroke-linecap="round"/>
     </svg>`
   }
 ];
+
 
 ---
 

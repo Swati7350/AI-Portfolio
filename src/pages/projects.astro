@@ -8,21 +8,24 @@ const projects = [
     image: "/images/projects/document-intelligence.jpg",
     alt: "Document intelligence application processing business documents on a laptop",
     description: "Transform business documents into searchable, actionable knowledge with AI. Upload documents, extract key information and get contextual answers from your files through an intelligent document interface.",
-    href: "/projects/document-intelligence/"
+    href: "/projects/document-intelligence/",
+    livePrototype: "https://livedemo-document-intelligence.parasaiinnovations.com/"
   },
   {
     title: "Invoice Reconciliation",
     image: "/images/projects/invoice-reconciliation.jpg",
     alt: "Invoice reconciliation workflow matching purchase orders, invoices and goods receipts",
     description: "An AI-powered reconciliation system that processes invoices and receipts, matches financial information, and highlights discrepancies. Reduce manual verification and make invoice reconciliation faster and more accurate.",
-    href: "/projects/invoice-reconciliation/"
+    href: "/projects/invoice-reconciliation/",
+    livePrototype: null
   },
   {
     title: "Intelligent WhatsApp Conversations",
     image: "/images/projects/whatsapp-conversations.jpg",
     alt: "AI agent assisting a customer through a WhatsApp conversation",
     description: "Deploy AI-powered agents that understand customer inquiries, retrieve business information, generate responses and automate everyday business processes — directly through WhatsApp.",
-    href: "/projects/whatsapp-ai-agent/"
+    href: "/projects/whatsapp-ai-agent/",
+    livePrototype: null
   }
 ];
 const pageStructuredData = {
@@ -62,9 +65,16 @@ const pageStructuredData = {
               <div class="project-content">
                 <h2>{project.title}</h2>
                 <p>{project.description}</p>
-                <a class="project-readmore" href={project.href} target={project.href.startsWith("https://") ? "_blank" : undefined} rel="noreferrer">
-                  Read More <span aria-hidden="true">→</span>
-                </a>
+                <div class="project-links">
+                  <a class="project-readmore" href={project.href} target={project.href.startsWith("https://") ? "_blank" : undefined} rel="noreferrer">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                  {project.livePrototype && (
+                    <a class="project-live-prototype" href={project.livePrototype} target="_blank" rel="noopener noreferrer">
+                      Live Prototype <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}
